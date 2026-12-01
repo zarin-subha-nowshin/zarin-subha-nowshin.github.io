@@ -6,7 +6,7 @@
 📄 **CV:** [Download (PDF)](dist/assets/Zarin_Subha_Nowshin_CV.pdf)
 ✉️ **Email:** zarin.nowshin645@gmail.com
 
-![Zarin Subha Nowshin](dist/assets/img/preview.png)
+![Zarin Subha Nowshin](src/assets/img/preview.png)
 
 ## About
 
