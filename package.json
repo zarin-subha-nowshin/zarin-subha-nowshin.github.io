@@ -1,6 +1,6 @@
 {
-    "title": "Resume",
-    "name": "startbootstrap-resume",
+    "title": "Zarin Subha Nowshin",
+    "name": "zarin-subha-nowshin-portfolio",
     "version": "7.0.6",
     "scripts": {
         "build": "npm run clean && npm run build:pug && npm run build:scss && npm run build:scripts && npm run build:assets",
@@ -12,7 +12,7 @@
         "start": "npm run build && node scripts/start.js",
         "start:debug": "npm run build && node scripts/start-debug.js"
     },
-    "description": "Resume is a simple, yet elegant resume and CV theme for Bootstrap 4.",
+    "description": "Academic portfolio of Zarin Subha Nowshin, English literature scholar and teacher.",
     "keywords": [
         "css",
         "sass",
@@ -21,19 +21,19 @@
         "theme",
         "template"
     ],
-    "homepage": "https://startbootstrap.com/theme/resume",
+    "homepage": "https://zarin-subha-nowshin.github.io/",
     "bugs": {
-        "url": "https://github.com/StartBootstrap/startbootstrap-resume/issues",
+        "url": "https://github.com/zarin-subha-nowshin/zarin-subha-nowshin.github.io/issues",
         "email": "feedback@startbootstrap.com"
     },
     "license": "MIT",
-    "author": "Start Bootstrap",
+    "author": "Zarin Subha Nowshin",
     "contributors": [
         "David Miller (https://davidmiller.io/)"
     ],
     "repository": {
         "type": "git",
-        "url": "https://github.com/StartBootstrap/startbootstrap-resume.git"
+        "url": "https://github.com/zarin-subha-nowshin/zarin-subha-nowshin.github.io.git"
     },
     "dependencies": {
         "bootstrap": "5.2.3"

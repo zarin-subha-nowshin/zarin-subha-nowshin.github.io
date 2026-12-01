@@ -1,0 +1,5 @@
+.resume-section .resume-section-content ul:not(.fa-ul):not(.list-inline):not(.navbar-nav) { padding-left: 1.2rem; margin-bottom: 0; }
+.resume-section h3 { font-size: 1.6rem; }
+.resume-section .fa-ul li { line-height: 1.6; }
+.site-footer { text-align: center; margin: 20px 0; font-size: 0.9rem; color: #6c757d; }
+.btn-primary, .btn-primary:hover { color: #fff; }
