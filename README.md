@@ -1,26 +1,38 @@
-## Preview
+# Zarin Subha Nowshin
 
-[![Resume Preview](https://assets.startbootstrap.com/img/screenshots/themes/resume.png)](https://startbootstrap.github.io/startbootstrap-resume/)
+**English literature scholar and teacher · Rajshahi, Bangladesh**
 
-**[View Live Preview](https://nahid-hasan-raju.github.io/)**
+🌐 **Website:** [zarin-subha-nowshin.github.io](https://zarin-subha-nowshin.github.io/)
+📄 **CV:** [Download (PDF)](dist/assets/Zarin_Subha_Nowshin_CV.pdf)
+✉️ **Email:** zarin.nowshin645@gmail.com
 
-
+![Zarin Subha Nowshin](dist/assets/img/profile.jpg)
 
 ## About
 
-Start Bootstrap is an open source library of free Bootstrap themes and templates. All of the free themes and templates on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
+I hold a B.A. (2023) and an M.A. (2024) in English from Varendra University, Rajshahi, where I earned the second-highest CGPA in my M.A. batch. My research focuses on South Asian and postcolonial literature, and I currently teach English as a Senior Assistant Teacher at Project Headway Lobelia School.
 
-- <https://startbootstrap.com>
-- <https://twitter.com/SBootstrap>
+**Research interests:** South Asian literature · Postcolonial literature and theory · Cultural studies · Dystopian literature · Feminist theory and criticism
 
-Start Bootstrap was created by and is maintained by **[David Miller](https://davidmiller.io/)**.
+## Publications
 
-- <https://davidmiller.io>
-- <https://twitter.com/davidmillerhere>
-- <https://github.com/davidtmiller>
+- “Neoliberalism and Neocolonialism: A Reading of Indra Sinha’s *Animal’s People*.” *Das Literarisch*, vol. 8, no. 1.
+- “Holocaust, Hollywood Movies and the Pedagogical Approaches towards the Discourses of Identity and Cultural Studies.” *The Faculty Journal of Arts*, University of Rajshahi, Special Volume 6 (Part 2).
 
-Start Bootstrap is based on the [Bootstrap](https://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
+## Recent conference presentations
 
-## Copyright and License
+- “Beyond Democracy: Precarity and the Politics of Grievability in K. Anis Ahmed’s *The World in My Hands*.” BNC 2026, Daffodil International University.
+- “Holocaust, Hollywood Movies and Pedagogical Approaches towards Discourses of Identity and Cultural Studies.” 3rd International Conference on Issues Around Pedagogy, University of Rajshahi, 2025.
+- “Subaltern Expression and Political Resistance in Indra Sinha’s *Animal’s People*.” International Conference on Arts and Humanities for Peacebuilding, 2025.
 
-Copyright 2013-2023 Start Bootstrap LLC. Code released under the [MIT](https://github.com/StartBootstrap/startbootstrap-resume/blob/master/LICENSE) license.
+The full list is on the [website](https://zarin-subha-nowshin.github.io/) and in the CV.
+
+---
+
+### Notes on editing this site
+
+- The live page is `dist/index.html`; edit it directly. Extra styles are in `dist/css/custom.css`.
+- Don't run `npm run build`. The `src/` folder still holds the original theme template and would overwrite the page.
+- To update the CV, replace `dist/assets/Zarin_Subha_Nowshin_CV.pdf` and keep the same file name.
+- The previous version of the page is saved as `dist/index-previous.html`. To go back, rename it to `dist/index.html`.
+- Theme: [Start Bootstrap Resume](https://github.com/StartBootstrap/startbootstrap-resume), MIT license.
